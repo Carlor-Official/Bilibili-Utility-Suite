@@ -23,9 +23,9 @@
 
 ---
 
-当前版本：**2.0.4**。基于萌卡 NT 3.5.2 统一插件协议 v3.1 重构整合（融合 OB 全量 B站 API 与全新 Atelier Studio WebUI），统一支持 Android（手机/平板）、PC Linux 与 QQ 官方机器人 API v2；本次重点修复用户协议 v2 群聊刷屏与三端协议识别问题，详见 [2.0.4 更新说明](release-notes-2.0.4.md)。
+当前版本：**2.0.5**。基于萌卡 NT 3.5.2 统一插件协议 v3.1 重构整合（融合 OB 全量 B站 API 与全新 Atelier Studio WebUI），统一支持 Android（手机/平板）、PC Linux 与 QQ 官方机器人 API v2；本次强化同账号多协议单路由严格绑定、离线立即暂停与入站消息去重，详见 [2.0.5 更新说明](release-notes-2.0.5.md)。
 
-**本版 2.0.4 托管 IPC 导入要求框架 3.5.2+（Linux amd64：`bilibili-suite-2.0.4-linux-amd64.tar.gz`）；旧版三平台独立/C++ 发行包仍保留在 1.7.0 Release 中。**
+**本版 2.0.5 托管 IPC 导入要求框架 3.5.2+（Linux amd64：`bilibili-suite-2.0.5-linux-amd64.tar.gz`）；旧版三平台独立/C++ 发行包仍保留在 1.7.0 Release 中。**
 
 ## 项目简介
 
