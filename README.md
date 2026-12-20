@@ -23,9 +23,9 @@
 
 ---
 
-当前版本：**2.0.10**。基于萌卡 NT 3.5.2 统一插件协议 v3.1 重构整合（融合 OB 全量 B站 API 与全新 Atelier Studio WebUI），同时提供 Linux 托管 IPC 容器包与 Windows 原生 Tauri v2 桌面端（`bilibili-suite-2.0.10-windows-amd64.zip`），修复私聊审批回信并增强 RapidOCR 封面审核兼容，详见 [2.0.10 更新说明](release-notes-2.0.10.md)。
+当前版本：**2.0.11**。基于萌卡 NT 3.5.2 统一插件协议 v3.1 重构整合（融合 OB 全量 B站 API 与全新 Atelier Studio WebUI），彻底移除用户协议签署链路并新增全局/分群静默模式与使用限制开关，同时提供 Linux 托管 IPC 容器包与 Windows 原生 Tauri v2 桌面端（`bilibili-suite-2.0.11-windows-amd64.zip`），详见 [2.0.11 更新说明](release-notes-2.0.11.md)。
 
-**本版 2.0.10 托管 IPC 导入要求框架 3.5.2+（Linux amd64：`bilibili-suite-2.0.10-linux-amd64.tar.gz`）；旧版三平台独立/C++ 发行包仍保留在 1.7.0 Release 中。**
+**本版 2.0.11 托管 IPC 导入要求框架 3.5.2+（Linux amd64：`bilibili-suite-2.0.11-linux-amd64.tar.gz`）；旧版三平台独立/C++ 发行包仍保留在 1.7.0 Release 中。**
 
 ## 项目简介
 
