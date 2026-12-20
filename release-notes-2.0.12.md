@@ -18,4 +18,6 @@
 ## 升级说明
 
 - 群管理员可发送「切换本群图片模式」或「切换本群文字模式」。私聊中发送「切换图片模式」或「切换文字模式」即可单独设置。
-- 保留原有配置和数据目录。升级前建议先备份，使用萌卡 NT 3.5.2 或更高版本。
+- 本版提供 Windows x64、Linux amd64 和 Linux ARM64 三个安装包。Linux 用户可运行 `uname -m`，显示 `aarch64` 或 `arm64` 时下载 [ARM64 包](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/download/2.0.12/bilibili-suite-2.0.12-linux-arm64.tar.gz)，显示 `x86_64` 时下载 amd64 包。
+- Linux 托管导入请使用萌卡 NT 3.5.3 或更高版本。3.5.2 无法识别插件声明的官方机器人事件。
+- 升级前请备份并保留原有配置和数据目录。

@@ -4,7 +4,7 @@
   <p>
     <a href="https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/latest"><img src="https://img.shields.io/badge/下载-GitHub%20Releases-6C5CE7?style=flat-square" alt="GitHub Releases" /></a>
     <img src="https://img.shields.io/badge/平台-Windows%20%7C%20Linux-2684FF?style=flat-square" alt="Windows 与 Linux" />
-    <img src="https://img.shields.io/badge/架构-amd64-00A884?style=flat-square" alt="amd64" />
+    <img src="https://img.shields.io/badge/架构-amd64%20%7C%20ARM64-00A884?style=flat-square" alt="amd64 和 ARM64" />
     <img src="https://img.shields.io/badge/消息-文字%20%2B%20图片-F59E0B?style=flat-square" alt="文字与图片消息" />
   </p>
 
@@ -83,9 +83,12 @@ Android 手机、平板和 Linux QQ 使用文字或图片菜单。官方机器�
 | 平台 | 安装包 | 使用方式 |
 | --- | --- | --- |
 | Windows x64 | `bilibili-suite-2.0.12-windows-amd64.zip` | 完整解压，双击 `BilibiliSuite-Desktop.exe`，在桌面端设置框架连接 |
-| Linux amd64 | `bilibili-suite-2.0.12-linux-amd64.tar.gz` | 在萌卡 NT 3.5.2 或更高版本的插件管理页面导入原压缩包，确认申请的权限后启动 |
+| Linux amd64 | `bilibili-suite-2.0.12-linux-amd64.tar.gz` | 适用于 `uname -m` 显示 `x86_64` 的服务器 |
+| Linux ARM64 | `bilibili-suite-2.0.12-linux-arm64.tar.gz` | 适用于 `uname -m` 显示 `aarch64` 或 `arm64` 的服务器 |
 
-Linux 托管安装会自动连接 IPC。Windows 桌面端请保留 `app` 和 `runtime` 两个目录，并在设置中选择正向或反向 WebSocket。
+Linux 托管安装请在 **萌卡 NT 3.5.3 或更高版本**的插件管理页面导入原压缩包，确认权限后启动。框架会自动连接 IPC。3.5.2 无法识别插件声明的官方机器人事件。
+
+Windows 桌面端请保留 `app` 和 `runtime` 两个目录，并在设置中选择正向或反向 WebSocket。
 
 ### 完成业务配置
 

@@ -6,7 +6,7 @@
   <p>
     <a href="https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/latest"><img src="https://img.shields.io/badge/download-GitHub%20Releases-6C5CE7?style=flat-square" alt="GitHub Releases" /></a>
     <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux-2684FF?style=flat-square" alt="Windows and Linux" />
-    <img src="https://img.shields.io/badge/architecture-amd64-00A884?style=flat-square" alt="amd64" />
+    <img src="https://img.shields.io/badge/architecture-amd64%20%7C%20ARM64-00A884?style=flat-square" alt="amd64 and ARM64" />
   </p>
 
   <p><strong>B站综合插件</strong></p>
@@ -44,7 +44,10 @@ Download the package for your system from the [2.0.12 release](https://github.co
 | Platform | Package | First launch |
 | --- | --- | --- |
 | Windows x64 | `bilibili-suite-2.0.12-windows-amd64.zip` | Extract the entire ZIP, run `BilibiliSuite-Desktop.exe` and configure the WebSocket connection. |
-| Linux amd64 | `bilibili-suite-2.0.12-linux-amd64.tar.gz` | Import the archive in MoeCard NT 3.5.2 or later, review the requested permissions and start the plugin. IPC connects automatically. |
+| Linux amd64 | `bilibili-suite-2.0.12-linux-amd64.tar.gz` | Choose this package if `uname -m` reports `x86_64`. |
+| Linux ARM64 | `bilibili-suite-2.0.12-linux-arm64.tar.gz` | Choose this package if `uname -m` reports `aarch64` or `arm64`. |
+
+For managed Linux installations, import the archive in **MoeCard NT 3.5.3 or later**, review the requested permissions and start the plugin. IPC connects automatically. Version 3.5.2 rejects the official bot events declared in the plugin manifest.
 
 Set the plugin owner, verify each bot's authorization and configure group features. Send `B站扫码登录` to the bot to sign in to Bilibili.
 
