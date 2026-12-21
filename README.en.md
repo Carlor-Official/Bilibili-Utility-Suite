@@ -1,4 +1,4 @@
-**[2.0.12 release notes](release-notes-2.0.12.md)** · Android and Linux QQ now show commands in a text or image menu. QQ Official Bots retain Markdown and native buttons.
+**[2.0.13 release notes](release-notes-2.0.13.md)** · Fixes missed commands after framework restarts and failed live and post notifications with group mentions or cover images. Existing subscriptions are preserved.
 
 <div align="center">
   <img src="bilibili-suite-cover.png" width="100%" alt="B站综合插件" />
@@ -39,13 +39,13 @@ Send `哔哩菜单` in chat to open the command menu.
 
 ## Installation
 
-Download the package for your system from the [2.0.12 release](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.12). Verify its SHA-256 checksum against `SHA256SUMS.txt` and back up your configuration and data before upgrading.
+Download the package for your system from the [2.0.13 release](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.13). Verify its SHA-256 checksum against `SHA256SUMS.txt` and back up your configuration and data before upgrading.
 
 | Platform | Package | First launch |
 | --- | --- | --- |
-| Windows x64 | `bilibili-suite-2.0.12-windows-amd64.zip` | Extract the entire ZIP, run `BilibiliSuite-Desktop.exe` and configure the WebSocket connection. |
-| Linux amd64 | `bilibili-suite-2.0.12-linux-amd64.tar.gz` | Choose this package if `uname -m` reports `x86_64`. |
-| Linux ARM64 | `bilibili-suite-2.0.12-linux-arm64.tar.gz` | Choose this package if `uname -m` reports `aarch64` or `arm64`. |
+| Windows x64 | `bilibili-suite-2.0.13-windows-amd64.zip` | Extract the entire ZIP, run `BilibiliSuite-Desktop.exe` and configure the WebSocket connection. |
+| Linux amd64 | `bilibili-suite-2.0.13-linux-amd64.tar.gz` | Choose this package if `uname -m` reports `x86_64`. |
+| Linux ARM64 | `bilibili-suite-2.0.13-linux-arm64.tar.gz` | Choose this package if `uname -m` reports `aarch64` or `arm64`. |
 
 For managed Linux installations, import the archive in **MoeCard NT 3.5.3 or later**, review the requested permissions and start the plugin. IPC connects automatically. Version 3.5.2 rejects the official bot events declared in the plugin manifest.
 
