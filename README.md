@@ -23,7 +23,7 @@
 
 ---
 
-**[2.0.14 更新说明](release-notes-2.0.14.md)** · 修复下播提醒延迟和直播时长偏长的问题，优化多账号轮询。监控需要有效的 B 站登录账号，升级后保留原有订阅。
+**[2.0.15 更新说明](release-notes-2.0.15.md)** · 确认机器人退群或群关系失效后，自动暂停该群推送并保留订阅。机器人重新加群后自动恢复，群成员无需重新订阅。
 
 ## 项目简介
 
@@ -78,13 +78,13 @@ Android 手机、平板和 Linux QQ 使用文字或图片菜单。官方机器�
 
 ## 下载与安装
 
-从 [2.0.14 发布页](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.14) 选择对应的压缩包。升级前请备份配置和数据目录，并用同一发布页的 `SHA256SUMS.txt` 核对下载文件。
+从 [2.0.15 发布页](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.15) 选择对应的压缩包。升级前请备份配置和数据目录，并用同一发布页的 `SHA256SUMS.txt` 核对下载文件。
 
 | 平台 | 安装包 | 使用方式 |
 | --- | --- | --- |
-| Windows x64 | `bilibili-suite-2.0.14-windows-amd64.zip` | 完整解压，双击 `BilibiliSuite-Desktop.exe`，在桌面端设置框架连接 |
-| Linux amd64 | `bilibili-suite-2.0.14-linux-amd64.tar.gz` | 适用于 `uname -m` 显示 `x86_64` 的服务器 |
-| Linux ARM64 | `bilibili-suite-2.0.14-linux-arm64.tar.gz` | 适用于 `uname -m` 显示 `aarch64` 或 `arm64` 的服务器 |
+| Windows x64 | `bilibili-suite-2.0.15-windows-amd64.zip` | 完整解压，双击 `BilibiliSuite-Desktop.exe`，在桌面端设置框架连接 |
+| Linux amd64 | `bilibili-suite-2.0.15-linux-amd64.tar.gz` | 适用于 `uname -m` 显示 `x86_64` 的服务器 |
+| Linux ARM64 | `bilibili-suite-2.0.15-linux-arm64.tar.gz` | 适用于 `uname -m` 显示 `aarch64` 或 `arm64` 的服务器 |
 
 Linux 托管安装请在 **萌卡 NT 3.5.3 或更高版本**的插件管理页面导入原压缩包，确认权限后启动。框架会自动连接 IPC。3.5.2 无法识别插件声明的官方机器人事件。
 

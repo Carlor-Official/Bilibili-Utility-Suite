@@ -1,4 +1,4 @@
-**[2.0.14 release notes](release-notes-2.0.14.md)** · Fixes delayed stream-end notifications and inflated stream durations. Monitoring now requires a valid Bilibili login. Existing subscriptions are preserved.
+**[2.0.15 release notes](release-notes-2.0.15.md)** · When the bot loses access to a group, notifications for that group pause automatically. Subscriptions stay intact and notifications resume when the bot rejoins.
 
 <div align="center">
   <img src="bilibili-suite-cover.png" width="100%" alt="B站综合插件" />
@@ -39,13 +39,13 @@ Send `哔哩菜单` in chat to open the command menu.
 
 ## Installation
 
-Download the package for your system from the [2.0.14 release](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.14). Verify its SHA-256 checksum against `SHA256SUMS.txt` and back up your configuration and data before upgrading.
+Download the package for your system from the [2.0.15 release](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.15). Verify its SHA-256 checksum against `SHA256SUMS.txt` and back up your configuration and data before upgrading.
 
 | Platform | Package | First launch |
 | --- | --- | --- |
-| Windows x64 | `bilibili-suite-2.0.14-windows-amd64.zip` | Extract the entire ZIP, run `BilibiliSuite-Desktop.exe` and configure the WebSocket connection. |
-| Linux amd64 | `bilibili-suite-2.0.14-linux-amd64.tar.gz` | Choose this package if `uname -m` reports `x86_64`. |
-| Linux ARM64 | `bilibili-suite-2.0.14-linux-arm64.tar.gz` | Choose this package if `uname -m` reports `aarch64` or `arm64`. |
+| Windows x64 | `bilibili-suite-2.0.15-windows-amd64.zip` | Extract the entire ZIP, run `BilibiliSuite-Desktop.exe` and configure the WebSocket connection. |
+| Linux amd64 | `bilibili-suite-2.0.15-linux-amd64.tar.gz` | Choose this package if `uname -m` reports `x86_64`. |
+| Linux ARM64 | `bilibili-suite-2.0.15-linux-arm64.tar.gz` | Choose this package if `uname -m` reports `aarch64` or `arm64`. |
 
 For managed Linux installations, import the archive in **MoeCard NT 3.5.3 or later**, review the requested permissions and start the plugin. IPC connects automatically. Version 3.5.2 rejects the official bot events declared in the plugin manifest.
 
