@@ -1,4 +1,4 @@
-**[2.0.15 release notes](release-notes-2.0.15.md)** · When the bot loses access to a group, notifications for that group pause automatically. Subscriptions stay intact and notifications resume when the bot rejoins.
+**[2.0.16 release notes](release-notes-2.0.16.md)** · Official bots now read their QQ number from the framework account list and can send image cards without image-host configuration. The Windows ZIP supports native IPC import and standalone use.
 
 <div align="center">
   <img src="bilibili-suite-cover.png" width="100%" alt="B站综合插件" />
@@ -39,21 +39,23 @@ Send `哔哩菜单` in chat to open the command menu.
 
 ## Installation
 
-Download the package for your system from the [2.0.15 release](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.15). Verify its SHA-256 checksum against `SHA256SUMS.txt` and back up your configuration and data before upgrading.
+Download the package for your system from the [2.0.16 release](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.16). Verify its SHA-256 checksum against `SHA256SUMS.txt` and back up your configuration and data before upgrading.
 
 | Platform | Package | First launch |
 | --- | --- | --- |
-| Windows x64 | `bilibili-suite-2.0.15-windows-amd64.zip` | Extract the entire ZIP, run `BilibiliSuite-Desktop.exe` and configure the WebSocket connection. |
-| Linux amd64 | `bilibili-suite-2.0.15-linux-amd64.tar.gz` | Choose this package if `uname -m` reports `x86_64`. |
-| Linux ARM64 | `bilibili-suite-2.0.15-linux-arm64.tar.gz` | Choose this package if `uname -m` reports `aarch64` or `arm64`. |
+| Windows x64 | `bilibili-suite-2.0.16-windows-amd64.zip` | Import the ZIP directly into MoeCard NT 3.7.0 for native IPC. For standalone use, extract it and run `BilibiliSuite-Desktop.exe`. |
+| Linux amd64 | `bilibili-suite-2.0.16-linux-amd64.tar.gz` | Choose this package if `uname -m` reports `x86_64`. |
+| Linux ARM64 | `bilibili-suite-2.0.16-linux-arm64.tar.gz` | Choose this package if `uname -m` reports `aarch64` or `arm64`. |
 
 For managed Linux installations, import the archive in **MoeCard NT 3.5.3 or later**, review the requested permissions and start the plugin. IPC connects automatically. Version 3.5.2 rejects the official bot events declared in the plugin manifest.
 
-Set the plugin owner, verify each bot's authorization and configure group features. Send `B站扫码登录` to the bot to sign in to Bilibili.
+The plugin reads each bot's QQ number from the framework and checks authorization automatically. Set the plugin owner and configure group features. Send `B站扫码登录` to the bot to sign in to Bilibili.
+
+Official bots use HTTPS links for rendered image cards. Without a configured public image URL or custom host, the plugin uploads those cards to `image.bilibilibot.com`. Anyone with the link can view the image. Login QR codes go directly to the requesting QQ conversation and stay off public image hosts. NT accounts continue to use framework file transfers.
 
 ## Custom Message Templates
 
-The WebUI provides 18 templates for live notifications and summaries, live events, dynamics and videos, bangumi updates, profile and live-room queries, decorations, and collections. Each bot has an independent global template set, while individual groups may override it. Variables are validated against a per-template allowlist, image variables remain real image messages, and no Markdown is generated.
+The WebUI provides templates for live notifications and summaries, live events, dynamics and videos, bangumi updates, profile and live-room queries, decorations, and collections. Each bot has an independent global template set, while individual groups may override it. Official bots support Markdown cards and native buttons.
 
 ## Isolation and Reliability
 
