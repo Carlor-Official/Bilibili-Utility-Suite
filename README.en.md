@@ -1,4 +1,4 @@
-**[2.0.16 release notes](release-notes-2.0.16.md)** · Official bots now read their QQ number from the framework account list and can send image cards without image-host configuration. The Windows ZIP supports native IPC import and standalone use.
+**[2.0.17 release notes](release-notes-2.0.17.md)** · WebUI redesigned into 7 flat sections with a global bot switcher and multi-type batch subscriptions; all 42 message templates & 19 image-card fields wired into runtime; async SQLite pooling and key stability fixes.
 
 <div align="center">
   <img src="bilibili-suite-cover.png" width="100%" alt="B站综合插件" />
@@ -39,13 +39,13 @@ Send `哔哩菜单` in chat to open the command menu.
 
 ## Installation
 
-Download the package for your system from the [2.0.16 release](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.16). Verify its SHA-256 checksum against `SHA256SUMS.txt` and back up your configuration and data before upgrading.
+Download the package for your system from the [2.0.17 release](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.17). Verify its SHA-256 checksum against `SHA256SUMS.txt` and back up your configuration and data before upgrading.
 
 | Platform | Package | First launch |
 | --- | --- | --- |
-| Windows x64 | `bilibili-suite-2.0.16-windows-amd64.zip` | Import the ZIP directly into MoeCard NT 3.7.0 for native IPC. For standalone use, extract it and run `BilibiliSuite-Desktop.exe`. |
-| Linux amd64 | `bilibili-suite-2.0.16-linux-amd64.tar.gz` | Choose this package if `uname -m` reports `x86_64`. |
-| Linux ARM64 | `bilibili-suite-2.0.16-linux-arm64.tar.gz` | Choose this package if `uname -m` reports `aarch64` or `arm64`. |
+| Windows x64 | `bilibili-suite-2.0.17-windows-amd64.zip` | Import the ZIP directly into MoeCard NT 3.7.0 for native IPC. For standalone use, extract it and run `BilibiliSuite-Desktop.exe`. |
+| Linux amd64 | `bilibili-suite-2.0.17-linux-amd64.tar.gz` | Choose this package if `uname -m` reports `x86_64`. |
+| Linux ARM64 | `bilibili-suite-2.0.17-linux-arm64.tar.gz` | Choose this package if `uname -m` reports `aarch64` or `arm64`. |
 
 For managed Linux installations, import the archive in **MoeCard NT 3.5.3 or later**, review the requested permissions and start the plugin. IPC connects automatically. Version 3.5.2 rejects the official bot events declared in the plugin manifest.
 

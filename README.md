@@ -23,7 +23,7 @@
 
 ---
 
-**[2.0.16 更新说明](release-notes-2.0.16.md)** · 官方机器人自动读取授权 QQ，图片卡片支持免配置图床。Windows ZIP 支持框架原生 IPC 导入和桌面独立运行。
+**[2.0.17 更新说明](release-notes-2.0.17.md)** · WebUI 精简为 7 个一级菜单并新增全局 Bot 切换与一键多类型订阅；全量 42 套消息模板与 19 项图内二层字段全面接通运行时；异步数据库池与多项核心稳定性修复上线。
 
 ## 项目简介
 
@@ -78,13 +78,13 @@ Android 手机、平板和 Linux QQ 使用文字或图片菜单。官方机器�
 
 ## 下载与安装
 
-从 [2.0.16 发布页](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.16) 选择对应的压缩包。升级前请备份配置和数据目录，并用同一发布页的 `SHA256SUMS.txt` 核对下载文件。
+从 [2.0.17 发布页](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.17) 选择对应的压缩包。升级前请备份配置和数据目录，并用同一发布页的 `SHA256SUMS.txt` 核对下载文件。
 
 | 平台 | 安装包 | 使用方式 |
 | --- | --- | --- |
-| Windows x64 | `bilibili-suite-2.0.16-windows-amd64.zip` | 萌卡 NT 3.7.0 可直接导入 ZIP。独立运行时完整解压，双击 `BilibiliSuite-Desktop.exe` |
-| Linux amd64 | `bilibili-suite-2.0.16-linux-amd64.tar.gz` | 适用于 `uname -m` 显示 `x86_64` 的服务器 |
-| Linux ARM64 | `bilibili-suite-2.0.16-linux-arm64.tar.gz` | 适用于 `uname -m` 显示 `aarch64` 或 `arm64` 的服务器 |
+| Windows x64 | `bilibili-suite-2.0.17-windows-amd64.zip` | 萌卡 NT 3.7.0 可直接导入 ZIP。独立运行时完整解压，双击 `BilibiliSuite-Desktop.exe` |
+| Linux amd64 | `bilibili-suite-2.0.17-linux-amd64.tar.gz` | 适用于 `uname -m` 显示 `x86_64` 的服务器 |
+| Linux ARM64 | `bilibili-suite-2.0.17-linux-arm64.tar.gz` | 适用于 `uname -m` 显示 `aarch64` 或 `arm64` 的服务器 |
 
 Linux 托管安装请在 **萌卡 NT 3.5.3 或更高版本**的插件管理页面导入原压缩包，确认权限后启动。框架会自动连接 IPC。3.5.2 无法识别插件声明的官方机器人事件。
 
