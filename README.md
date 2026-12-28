@@ -23,7 +23,7 @@
 
 ---
 
-**[2.0.18 更新说明](release-notes-2.0.18.md)** · 全面治理 OB + NT 群聊与私聊关系失效、群禁言自动冷却、主动消息开关与日额度限流；修复私聊关系失效死循环重试与 11293 误探测；WebUI 新增「推送异常与关系管理」分类筛选、一键批量清理僵尸订阅及超期自动清理策略。
+**[2.0.19 更新说明](release-notes-2.0.19.md)** · 同一个 B站 UID 审核通过后后续申请默认自动通过，原群正常发送同意通知，全局管理员私聊仅推送默认通过信息与「用户信息」「撤回通过」双按钮；支持一键撤回并恢复该 UID 人工审核。
 
 ## 项目简介
 
@@ -78,13 +78,13 @@ Android 手机、平板和 Linux QQ 使用文字或图片菜单。官方机器�
 
 ## 下载与安装
 
-从 [2.0.18 发布页](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.18) 选择对应的压缩包。升级前请备份配置和数据目录，并用同一发布页的 `SHA256SUMS.txt` 核对下载文件。
+从 [2.0.19 发布页](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.19) 选择对应的压缩包。升级前请备份配置和数据目录，并用同一发布页的 `SHA256SUMS.txt` 核对下载文件。
 
 | 平台 | 安装包 | 使用方式 |
 | --- | --- | --- |
-| Windows x64 | `bilibili-suite-2.0.18-windows-amd64.zip` | 萌卡 NT 3.7.0 可直接导入 ZIP。独立运行时完整解压，双击 `BilibiliSuite-Desktop.exe` |
-| Linux amd64 | `bilibili-suite-2.0.18-linux-amd64.tar.gz` | 适用于 `uname -m` 显示 `x86_64` 的服务器 |
-| Linux ARM64 | `bilibili-suite-2.0.18-linux-arm64.tar.gz` | 适用于 `uname -m` 显示 `aarch64` 或 `arm64` 的服务器 |
+| Windows x64 | `bilibili-suite-2.0.19-windows-amd64.zip` | 萌卡 NT 3.7.0 可直接导入 ZIP。独立运行时完整解压，双击 `BilibiliSuite-Desktop.exe` |
+| Linux amd64 | `bilibili-suite-2.0.19-linux-amd64.tar.gz` | 适用于 `uname -m` 显示 `x86_64` 的服务器 |
+| Linux ARM64 | `bilibili-suite-2.0.19-linux-arm64.tar.gz` | 适用于 `uname -m` 显示 `aarch64` 或 `arm64` 的服务器 |
 
 Linux 托管安装请在 **萌卡 NT 3.5.3 或更高版本**的插件管理页面导入原压缩包，确认权限后启动。框架会自动连接 IPC。3.5.2 无法识别插件声明的官方机器人事件。
 
