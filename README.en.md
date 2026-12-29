@@ -1,4 +1,4 @@
-**[2.0.20 release notes](release-notes-2.0.20.md)** · Official Bot group proactive preflight & recovery now silently check `ob_get_group_bot_state` (zero probe spam when enabled and zero `40034105` retries while disabled), display real-time group permission status, `@` the group owner via `ob_get_group_info`, and provide an exact mobile QQ 9.5 3-step setup guide with one-click silent recheck.
+**[2.0.21 release notes](release-notes-2.0.21.md)** · Next-gen low-latency dynamic & live push pipeline: switches primary live batch polling to zero-412 `xlive/getRoomBaseInfo` with Scheme B on-demand single-room shared WSS (active 7-day / live / guard-gift rooms + broken-room exponential backoff), and upgrades dynamic discovery with 100B `feed/all/update` red-dot probes, `portal` live synergy, greedy set-cover, Fast-Path direct push, cross-session public detail sharing (strictly isolating charge/fan-only posts), UID hot/warm/cold tiering, and drift-proof render caching.
 
 <div align="center">
   <img src="bilibili-suite-cover.png" width="100%" alt="B站综合插件" />
@@ -39,13 +39,13 @@ Send `哔哩菜单` in chat to open the command menu.
 
 ## Installation
 
-Download the package for your system from the [2.0.20 release](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.20). Verify its SHA-256 checksum against `SHA256SUMS.txt` and back up your configuration and data before upgrading.
+Download the package for your system from the [2.0.21 release](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.21). Verify its SHA-256 checksum against `SHA256SUMS.txt` and back up your configuration and data before upgrading.
 
 | Platform | Package | First launch |
 | --- | --- | --- |
-| Windows x64 | `bilibili-suite-2.0.20-windows-amd64.zip` | Import the ZIP directly into MoeCard NT 3.7.0 for native IPC. For standalone use, extract it and run `BilibiliSuite-Desktop.exe`. |
-| Linux amd64 | `bilibili-suite-2.0.20-linux-amd64.tar.gz` | Choose this package if `uname -m` reports `x86_64`. |
-| Linux ARM64 | `bilibili-suite-2.0.20-linux-arm64.tar.gz` | Choose this package if `uname -m` reports `aarch64` or `arm64`. |
+| Windows x64 | `bilibili-suite-2.0.21-windows-amd64.zip` | Import the ZIP directly into MoeCard NT 3.7.0 for native IPC. For standalone use, extract it and run `BilibiliSuite-Desktop.exe`. |
+| Linux amd64 | `bilibili-suite-2.0.21-linux-amd64.tar.gz` | Choose this package if `uname -m` reports `x86_64`. |
+| Linux ARM64 | `bilibili-suite-2.0.21-linux-arm64.tar.gz` | Choose this package if `uname -m` reports `aarch64` or `arm64`. |
 
 For managed Linux installations, import the archive in **MoeCard NT 3.5.3 or later**, review the requested permissions and start the plugin. IPC connects automatically. Version 3.5.2 rejects the official bot events declared in the plugin manifest.
 
