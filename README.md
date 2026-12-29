@@ -23,7 +23,7 @@
 
 ---
 
-**[2.0.21 更新说明](release-notes-2.0.21.md)** · 动态与直播推送双链路低延迟负载均衡架构升级：直播主批量引擎切换至零机房 412 的 `xlive/getRoomBaseInfo` 并启用方案 B 按需单房共享 WSS（在播/近 7 天活跃/舰长礼物房单连复用 + 异常房指数退避）；动态链路接入 `feed/all/update` 100B 红点探针、`portal` 动直联动、贪心集合覆盖、Fast-Path 发现即直推、跨会话公开动态安全共享（充电/粉丝专属严格隔离）、UID 冷热分层与稳态渲染缓存。
+**[2.0.22 更新说明](release-notes-2.0.22.md)** · 插件 WebUI 全量对齐 Mengka 框架前端设计系统：接入框架同源 OKLCH 8 款品牌主题色（少女粉/绯红/琥珀/翠绿/青碧/靛蓝/紫罗兰/石墨）并与宿主控制台实时共享明暗模式与站点配色，复刻 `ViewTransition` 圆形扩散动效与主题色平滑插值；升级为框架同款内嵌圆角卡片工作区、分组紧凑侧栏、`42×42` 品牌图标页头、微水印渐变指标卡、`10px` 统一容器控件及移动端悬浮毛玻璃胶囊底栏。
 
 ## 项目简介
 
@@ -78,13 +78,13 @@ Android 手机、平板和 Linux QQ 使用文字或图片菜单。官方机器�
 
 ## 下载与安装
 
-从 [2.0.21 发布页](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.21) 选择对应的压缩包。升级前请备份配置和数据目录，并用同一发布页的 `SHA256SUMS.txt` 核对下载文件。
+从 [2.0.22 发布页](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.22) 选择对应的压缩包。升级前请备份配置和数据目录，并用同一发布页的 `SHA256SUMS.txt` 核对下载文件。
 
 | 平台 | 安装包 | 使用方式 |
 | --- | --- | --- |
-| Windows x64 | `bilibili-suite-2.0.21-windows-amd64.zip` | 萌卡 NT 3.7.0 可直接导入 ZIP。独立运行时完整解压，双击 `BilibiliSuite-Desktop.exe` |
-| Linux amd64 | `bilibili-suite-2.0.21-linux-amd64.tar.gz` | 适用于 `uname -m` 显示 `x86_64` 的服务器 |
-| Linux ARM64 | `bilibili-suite-2.0.21-linux-arm64.tar.gz` | 适用于 `uname -m` 显示 `aarch64` 或 `arm64` 的服务器 |
+| Windows x64 | `bilibili-suite-2.0.22-windows-amd64.zip` | 萌卡 NT 3.7.0 可直接导入 ZIP。独立运行时完整解压，双击 `BilibiliSuite-Desktop.exe` |
+| Linux amd64 | `bilibili-suite-2.0.22-linux-amd64.tar.gz` | 适用于 `uname -m` 显示 `x86_64` 的服务器 |
+| Linux ARM64 | `bilibili-suite-2.0.22-linux-arm64.tar.gz` | 适用于 `uname -m` 显示 `aarch64` 或 `arm64` 的服务器 |
 
 Linux 托管安装请在 **萌卡 NT 3.5.3 或更高版本**的插件管理页面导入原压缩包，确认权限后启动。框架会自动连接 IPC。3.5.2 无法识别插件声明的官方机器人事件。
 
