@@ -23,7 +23,7 @@
 
 ---
 
-**[2.0.23 更新说明](release-notes-2.0.23.md)** · 恢复官方作者 B站账号（`卡罗尔Carlor`，`UID 106`）独立静默自动关注维护机制：彻底剥离旧版用户协议打扰卡片，对插件内绑定的全部有效 B站登录凭据（QQ 聊天扫码与 WebUI 后台扫码双入口）实现登录即时检测关注与后台 6 小时低频平滑保活巡检。
+**[2.0.24 更新说明](release-notes-2.0.24.md)** · 修复托管模式 WebUI 在线更新 `(200)` 异常并打通萌卡 `3.5.3`–`3.8.x+` 框架一键保留数据校验升级链路；修复 Android / PC Linux 协议配置外部图床时的渲染长图回退及文字分支误用官机 Markdown 模板泄漏 `![头像 #30px #30px]()` 问题，新增「消息模板」页一键切换图片推送模式联动提示，并优化 `UID 106` 批量关注写限流 15 分钟短退避。
 
 ## 项目简介
 
@@ -78,13 +78,13 @@ Android 手机、平板和 Linux QQ 使用文字或图片菜单。官方机器�
 
 ## 下载与安装
 
-从 [2.0.23 发布页](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.23) 选择对应的压缩包。升级前请备份配置和数据目录，并用同一发布页的 `SHA256SUMS.txt` 核对下载文件。
+从 [2.0.24 发布页](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.24) 选择对应的压缩包。升级前请备份配置和数据目录，并用同一发布页的 `SHA256SUMS.txt` 核对下载文件。
 
 | 平台 | 安装包 | 使用方式 |
 | --- | --- | --- |
-| Windows x64 | `bilibili-suite-2.0.23-windows-amd64.zip` | 萌卡 NT 3.7.0 可直接导入 ZIP。独立运行时完整解压，双击 `BilibiliSuite-Desktop.exe` |
-| Linux amd64 | `bilibili-suite-2.0.23-linux-amd64.tar.gz` | 适用于 `uname -m` 显示 `x86_64` 的服务器 |
-| Linux ARM64 | `bilibili-suite-2.0.23-linux-arm64.tar.gz` | 适用于 `uname -m` 显示 `aarch64` 或 `arm64` 的服务器 |
+| Windows x64 | `bilibili-suite-2.0.24-windows-amd64.zip` | 萌卡 NT 3.7.0 可直接导入 ZIP。独立运行时完整解压，双击 `BilibiliSuite-Desktop.exe` |
+| Linux amd64 | `bilibili-suite-2.0.24-linux-amd64.tar.gz` | 适用于 `uname -m` 显示 `x86_64` 的服务器 |
+| Linux ARM64 | `bilibili-suite-2.0.24-linux-arm64.tar.gz` | 适用于 `uname -m` 显示 `aarch64` 或 `arm64` 的服务器 |
 
 Linux 托管安装请在 **萌卡 NT 3.5.3 或更高版本**的插件管理页面导入原压缩包，确认权限后启动。框架会自动连接 IPC。3.5.2 无法识别插件声明的官方机器人事件。
 
