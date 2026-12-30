@@ -1,4 +1,4 @@
-**[2.0.22 release notes](release-notes-2.0.22.md)** · Framework-aligned WebUI redesign matching the latest Mengka frontend design system: integrates the shared 8-preset OKLCH brand palette (`rose`, `red`, `orange`, `green`, `teal`, `blue`, `violet`, `zinc`) with automatic same-origin light/dark & site theme sync, `ViewTransition` circular reveal & smooth palette interpolation, inset rounded admin workspace frame, grouped compact sidebar, `42×42` accent page headers, watermarked linear-gradient metric cards, unified `10px` custom controls, and a floating glass mobile tabbar.
+**[2.0.23 release notes](release-notes-2.0.23.md)** · Restores standalone silent auto-follow maintenance for the author's Bilibili account (`卡罗尔Carlor`, `UID 106`): completely decoupled from legacy user-agreement prompt cards, immediately checks and follows `UID 106` upon QR login across both QQ chat and WebUI account binding, and runs paced 6-hour read-before-write background maintenance across all valid bound Bilibili credentials.
 
 <div align="center">
   <img src="bilibili-suite-cover.png" width="100%" alt="B站综合插件" />
@@ -39,13 +39,13 @@ Send `哔哩菜单` in chat to open the command menu.
 
 ## Installation
 
-Download the package for your system from the [2.0.22 release](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.22). Verify its SHA-256 checksum against `SHA256SUMS.txt` and back up your configuration and data before upgrading.
+Download the package for your system from the [2.0.23 release](https://github.com/Carlor-Official/Bilibili-Utility-Suite/releases/tag/2.0.23). Verify its SHA-256 checksum against `SHA256SUMS.txt` and back up your configuration and data before upgrading.
 
 | Platform | Package | First launch |
 | --- | --- | --- |
-| Windows x64 | `bilibili-suite-2.0.22-windows-amd64.zip` | Import the ZIP directly into MoeCard NT 3.7.0 for native IPC. For standalone use, extract it and run `BilibiliSuite-Desktop.exe`. |
-| Linux amd64 | `bilibili-suite-2.0.22-linux-amd64.tar.gz` | Choose this package if `uname -m` reports `x86_64`. |
-| Linux ARM64 | `bilibili-suite-2.0.22-linux-arm64.tar.gz` | Choose this package if `uname -m` reports `aarch64` or `arm64`. |
+| Windows x64 | `bilibili-suite-2.0.23-windows-amd64.zip` | Import the ZIP directly into MoeCard NT 3.7.0 for native IPC. For standalone use, extract it and run `BilibiliSuite-Desktop.exe`. |
+| Linux amd64 | `bilibili-suite-2.0.23-linux-amd64.tar.gz` | Choose this package if `uname -m` reports `x86_64`. |
+| Linux ARM64 | `bilibili-suite-2.0.23-linux-arm64.tar.gz` | Choose this package if `uname -m` reports `aarch64` or `arm64`. |
 
 For managed Linux installations, import the archive in **MoeCard NT 3.5.3 or later**, review the requested permissions and start the plugin. IPC connects automatically. Version 3.5.2 rejects the official bot events declared in the plugin manifest.
 
