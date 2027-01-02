@@ -1,4 +1,4 @@
-**[2.0.27 release notes](release-notes-2.0.27.md)** · Fixes missing pushes for text-only Opus posts (`DYNAMIC_TYPE_DRAW` without images) and posts ending with `...`/`…` under low-latency multi-subscriber Fast-Path fan-out: settles text-only Opus inline in 5s without redundant HTML scraping, coalesces transient detail errors across concurrent subscribers, enforces 8-second time-windowed retry counting, and falls back to usable feed payloads rather than silently dropping dynamics.
+**[2.0.28 release notes](release-notes-2.0.28.md)** · Sets the group/conversation automatic Bilibili link parse master switch (`parse_enabled`) to OFF by default, visually syncs sub-switches to OFF when the master switch is disabled, and keeps passive group link parsing silent for group members who have not logged into Bilibili.
 
 <div align="center">
   <img src="bilibili-suite-cover.png" width="100%" alt="B站综合插件" />
